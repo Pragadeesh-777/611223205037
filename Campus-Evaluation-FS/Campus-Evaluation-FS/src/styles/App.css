@@ -1,0 +1,17 @@
+
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+header{
+    background:#1976d2;
+    color:white;
+    padding:20px;
+}
+
+.card{
+    border:1px solid #ddd;
+    margin:20px;
+    padding:20px;
+}
